@@ -2044,14 +2044,21 @@ a:focus-visible {
   color: var(--gray);
 }
 
-.product-grid.fritos-grid {
+.product-grid:is(.fritos-grid, .churros-grid) {
   display: flex;
   flex-wrap: wrap;
-  max-width: calc(3 * var(--product-card-width) + 36px);
   margin-inline: auto;
 }
 
-.fritos-grid .product-card {
+.product-grid.fritos-grid {
+  max-width: calc(3 * var(--product-card-width) + 36px);
+}
+
+.product-grid.churros-grid {
+  max-width: calc(4 * var(--product-card-width) + 54px);
+}
+
+:is(.fritos-grid, .churros-grid) .product-card {
   flex: 0 0 min(100%, var(--product-card-width));
   height: auto;
 }
@@ -3210,7 +3217,7 @@ button.card-tag:active {
     border-radius: 30px;
   }
 
-  .product-grid.fritos-grid {
+  .product-grid:is(.fritos-grid, .churros-grid) {
     max-width: calc(2 * var(--product-card-width) + 32px);
   }
 

@@ -122,7 +122,7 @@ const catalog = {
     ],
   },
   churros: {
-    tabs: ["Todos", "Nutella", "Chocolate branco", "Doce de leite", "Chocolate", "Sensação", "Limoleite", "Pistache"],
+    tabs: ["Todos", "Nutella", "Chocolate branco", "Doce de leite", "Chocolate", "Limoleite", "Sensação", "Pistache"],
     products: [
       {
         title: "Churros de Nutella",
@@ -153,18 +153,18 @@ const catalog = {
         tag: "Chocolate ao leite",
       },
       {
-        title: "Churros Sensação",
-        kind: "Sensação",
-        image: "assets/churros-foto-sensacao.webp",
-        description: "Massa de chocolate com recheio de morango.",
-        tag: "Sensação",
-      },
-      {
         title: "Churros Limoleite",
         kind: "Limoleite",
         image: "assets/churros-foto-limoleite.webp",
         description: "Massa de limão com recheio de doce de leite.",
         tag: "Limoleite",
+      },
+      {
+        title: "Churros Sensação",
+        kind: "Sensação",
+        image: "assets/churros-foto-sensacao.webp",
+        description: "Massa de chocolate com recheio de morango.",
+        tag: "Sensação",
       },
       {
         title: "Churros de Pistache",
